@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 76" width="100%" role="img" aria-label="Natnael Andualem Sleek Dark Pro Footer">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+      .mono { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="858" height="74" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+  <rect x="30" y="16" width="800" height="2" rx="1" fill="#21262d" />
+  <rect x="30" y="16" width="140" height="2" rx="1" fill="#58a6ff">
+    <animate attributeName="x" values="30;690;30" dur="5s" repeatCount="indefinite" />
+  </rect>
+  <text x="430" y="46" text-anchor="middle" class="sans" font-size="13.5" fill="#c9d1d9">
+    Natnael Andualem  •  <tspan fill="#58a6ff" class="mono">natnaels1221@gmail.com</tspan>  •  github.com/natnaels1221-design
+  </text>
+</svg>
