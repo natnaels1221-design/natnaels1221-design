@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="100%" role="img" aria-label="Natnael Andualem Neon Cyberpunk Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="100%" role="img" aria-label="Natnael Andualem Tactical Cyber Banner">
   <defs>
-    <linearGradient id="tokyoBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090b16" />
-      <stop offset="55%" stop-color="#14112b" />
-      <stop offset="100%" stop-color="#0b1021" />
+    <linearGradient id="cyberBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="55%" stop-color="#0a1324" />
+      <stop offset="100%" stop-color="#050914" />
     </linearGradient>
-    <linearGradient id="neonRim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" />
-      <stop offset="50%" stop-color="#bb9af7" />
-      <stop offset="100%" stop-color="#ff2a85" />
+    <linearGradient id="tacticalRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#ff5500" />
     </linearGradient>
     <linearGradient id="horizonGlow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0" />
-      <stop offset="50%" stop-color="#ff2a85" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.06" />
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00e5ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ff5500" stop-opacity="0.06" />
     </linearGradient>
     <filter id="cyanGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -30,7 +30,7 @@
       .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
       .pulse { animation: pulseAnim 2.2s ease-in-out infinite; }
       .glitchCyan { animation: glitchC 4.5s infinite; }
-      .glitchPink { animation: glitchP 4.5s infinite; }
+      .glitchOrange { animation: glitchO 4.5s infinite; }
       .blink { animation: blinkCur 1s steps(2, start) infinite; }
       @keyframes pulseAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
       @keyframes blinkCur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
@@ -39,7 +39,7 @@
         90% { transform: translate(-5px, -1px); opacity: 0.9; }
         92% { transform: translate(1px, 1px); opacity: 0.5; }
       }
-      @keyframes glitchP {
+      @keyframes glitchO {
         0%, 88%, 100% { transform: translate(2px, 0); opacity: 0.65; }
         90% { transform: translate(5px, 1px); opacity: 0.9; }
         92% { transform: translate(-1px, -1px); opacity: 0.5; }
@@ -47,14 +47,13 @@
     </style>
   </defs>
 
-  <!-- Chamfered Cyberpunk Frame -->
-  <polygon points="22,2 838,2 858,22 858,268 838,288 22,288 2,268 2,22" fill="url(#tokyoBg)" stroke="url(#neonRim)" stroke-width="2" />
+  <!-- Chamfered Tactical Frame -->
+  <polygon points="22,2 838,2 858,22 858,268 838,288 22,288 2,268 2,22" fill="url(#cyberBg)" stroke="url(#tacticalRim)" stroke-width="2" />
 
   <g clip-path="url(#hudClip)">
-    <!-- Synthwave Perspective Grid Floor -->
+    <!-- Tactical Perspective Grid Floor -->
     <rect x="0" y="185" width="860" height="105" fill="url(#horizonGlow)" />
-    <g stroke="#bb9af7" stroke-opacity="0.22" stroke-width="1">
-      <!-- Perspective verticals -->
+    <g stroke="#3b82f6" stroke-opacity="0.24" stroke-width="1">
       <line x1="430" y1="185" x2="430" y2="290" />
       <line x1="360" y1="185" x2="210" y2="290" />
       <line x1="500" y1="185" x2="650" y2="290" />
@@ -62,73 +61,72 @@
       <line x1="570" y1="185" x2="840" y2="290" />
       <line x1="210" y1="185" x2="-120" y2="290" />
       <line x1="650" y1="185" x2="980" y2="290" />
-      <!-- Horizontal animated grid bars -->
       <line x1="0" y1="195" x2="860" y2="195">
         <animate attributeName="y1" values="188;288" dur="3.5s" repeatCount="indefinite" />
         <animate attributeName="y2" values="188;288" dur="3.5s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0.08;0.38;0.05" dur="3.5s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.08;0.4;0.05" dur="3.5s" repeatCount="indefinite" />
       </line>
       <line x1="0" y1="225" x2="860" y2="225">
         <animate attributeName="y1" values="188;288" dur="3.5s" begin="1.15s" repeatCount="indefinite" />
         <animate attributeName="y2" values="188;288" dur="3.5s" begin="1.15s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0.08;0.38;0.05" dur="3.5s" begin="1.15s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.08;0.4;0.05" dur="3.5s" begin="1.15s" repeatCount="indefinite" />
       </line>
       <line x1="0" y1="255" x2="860" y2="255">
         <animate attributeName="y1" values="188;288" dur="3.5s" begin="2.3s" repeatCount="indefinite" />
         <animate attributeName="y2" values="188;288" dur="3.5s" begin="2.3s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0.08;0.38;0.05" dur="3.5s" begin="2.3s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.08;0.4;0.05" dur="3.5s" begin="2.3s" repeatCount="indefinite" />
       </line>
     </g>
 
-    <!-- Glowing Horizon Line -->
-    <line x1="0" y1="185" x2="860" y2="185" stroke="url(#neonRim)" stroke-width="1.5" opacity="0.8" />
+    <!-- Horizon Line -->
+    <line x1="0" y1="185" x2="860" y2="185" stroke="url(#tacticalRim)" stroke-width="1.5" opacity="0.85" />
 
-    <!-- Floating Neon Particles -->
-    <circle cx="95" cy="64" r="2" fill="#00f0ff" opacity="0.7">
+    <!-- Tactical Sparks -->
+    <circle cx="95" cy="64" r="2" fill="#00e5ff" opacity="0.75">
       <animate attributeName="cy" values="64;44;64" dur="4s" repeatCount="indefinite" />
     </circle>
-    <circle cx="760" cy="78" r="2.2" fill="#ff2a85" opacity="0.75">
+    <circle cx="760" cy="78" r="2.2" fill="#ff5500" opacity="0.8">
       <animate attributeName="cy" values="78;55;78" dur="5s" repeatCount="indefinite" />
     </circle>
-    <circle cx="690" cy="42" r="1.5" fill="#bb9af7" opacity="0.8">
+    <circle cx="690" cy="42" r="1.5" fill="#3b82f6" opacity="0.8">
       <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3s" repeatCount="indefinite" />
     </circle>
-    <circle cx="170" cy="140" r="1.6" fill="#00f0ff" opacity="0.6">
+    <circle cx="170" cy="140" r="1.6" fill="#00e5ff" opacity="0.65">
       <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.6s" repeatCount="indefinite" />
     </circle>
   </g>
 
   <!-- Corner HUD Accents -->
-  <polyline points="20,42 20,20 42,20" fill="none" stroke="#00f0ff" stroke-width="2.5" />
-  <polyline points="818,20 840,20 840,42" fill="none" stroke="#ff2a85" stroke-width="2.5" />
-  <polyline points="20,248 20,270 42,270" fill="none" stroke="#ff2a85" stroke-width="2.5" />
-  <polyline points="818,270 840,270 840,248" fill="none" stroke="#00f0ff" stroke-width="2.5" />
+  <polyline points="20,42 20,20 42,20" fill="none" stroke="#00e5ff" stroke-width="2.5" />
+  <polyline points="818,20 840,20 840,42" fill="none" stroke="#ff5500" stroke-width="2.5" />
+  <polyline points="20,248 20,270 42,270" fill="none" stroke="#ff5500" stroke-width="2.5" />
+  <polyline points="818,270 840,270 840,248" fill="none" stroke="#00e5ff" stroke-width="2.5" />
 
   <!-- Top Telemetry Bar -->
-  <text x="52" y="42" class="mono" font-size="11.5" fill="#00f0ff" letter-spacing="1.2">
-    SYS://NATNAELS1221-DESIGN   <tspan fill="#565f89">|</tspan>   <tspan fill="#bb9af7">SECTOR: ETH-WCU</tspan>
+  <text x="52" y="42" class="mono" font-size="11.5" fill="#00e5ff" letter-spacing="1.2">
+    SYS://NATNAELS1221-DESIGN   <tspan fill="#475569">|</tspan>   <tspan fill="#60a5fa">SECTOR: ETH-WCU</tspan>
   </text>
-  <circle cx="728" cy="38" r="4" fill="#ff2a85" class="pulse" />
-  <text x="740" y="42" class="mono" font-size="11.5" fill="#ff2a85" font-weight="bold">NEON_LINK</text>
+  <circle cx="722" cy="38" r="4" fill="#ff5500" class="pulse" />
+  <text x="734" y="42" class="mono" font-size="11.5" fill="#ff5500" font-weight="bold">CYBER_ACTIVE</text>
 
-  <!-- Chromatic Aberration Glitch Title -->
+  <!-- Chromatic Glitch Title (Cyan + Blaze Orange) -->
   <g filter="url(#cyanGlow)">
-    <text x="430" y="118" text-anchor="middle" class="sans glitchCyan" font-size="50" font-weight="900" letter-spacing="5" fill="#00f0ff">NATNAEL ANDUALEM</text>
-    <text x="430" y="118" text-anchor="middle" class="sans glitchPink" font-size="50" font-weight="900" letter-spacing="5" fill="#ff2a85">NATNAEL ANDUALEM</text>
-    <text x="430" y="118" text-anchor="middle" class="sans" font-size="50" font-weight="900" letter-spacing="5" fill="#f7f9ff">NATNAEL ANDUALEM</text>
+    <text x="430" y="118" text-anchor="middle" class="sans glitchCyan" font-size="50" font-weight="900" letter-spacing="5" fill="#00e5ff">NATNAEL ANDUALEM</text>
+    <text x="430" y="118" text-anchor="middle" class="sans glitchOrange" font-size="50" font-weight="900" letter-spacing="5" fill="#ff5500">NATNAEL ANDUALEM</text>
+    <text x="430" y="118" text-anchor="middle" class="sans" font-size="50" font-weight="900" letter-spacing="5" fill="#f8fafc">NATNAEL ANDUALEM</text>
   </g>
 
   <!-- Subtitle Pill -->
-  <rect x="135" y="138" width="590" height="30" rx="15" fill="#13172b" fill-opacity="0.88" stroke="url(#neonRim)" stroke-width="1.2" />
-  <text x="430" y="158" text-anchor="middle" class="mono" font-size="12.5" fill="#c0caf5" letter-spacing="1.2">
-    <tspan fill="#00f0ff">SOFTWARE ENG. STUDENT</tspan>  •  <tspan fill="#ff2a85">LOGIC OBSESSED</tspan>  •  <tspan fill="#bb9af7">FULL-STACK BUILDER</tspan>
+  <rect x="135" y="138" width="590" height="30" rx="6" fill="#0b1120" fill-opacity="0.92" stroke="url(#tacticalRim)" stroke-width="1.2" />
+  <text x="430" y="158" text-anchor="middle" class="mono" font-size="12.5" fill="#cbd5e1" letter-spacing="1.2">
+    <tspan fill="#00e5ff">SOFTWARE ENG. STUDENT</tspan>  //  <tspan fill="#ff5500">LOGIC OBSESSED</tspan>  //  <tspan fill="#60a5fa">SYSTEM ARCHITECT</tspan>
   </text>
 
   <!-- Bottom HUD Readout -->
-  <text x="430" y="226" text-anchor="middle" class="mono" font-size="12.5" fill="#a9b1d6">
-    <tspan fill="#00f0ff">&gt;_</tspan> Building meaningful systems at <tspan fill="#f7f9ff" font-weight="bold">Wachamo University</tspan>
+  <text x="430" y="226" text-anchor="middle" class="mono" font-size="12.5" fill="#94a3b8">
+    <tspan fill="#00e5ff">&gt;_</tspan> Engineering meaningful systems at <tspan fill="#f8fafc" font-weight="bold">Wachamo University</tspan>
   </text>
-  <text x="430" y="252" text-anchor="middle" class="mono" font-size="12" fill="#bb9af7">
-    PHP • MySQL • JavaScript • React • Node.js • Python • Java <tspan fill="#ff2a85" class="blink">&#9612;</tspan>
+  <text x="430" y="252" text-anchor="middle" class="mono" font-size="12" fill="#60a5fa">
+    PHP • MySQL • JavaScript • React • Node.js • Python • Java <tspan fill="#ff5500" class="blink">&#9608;</tspan>
   </text>
 </svg>

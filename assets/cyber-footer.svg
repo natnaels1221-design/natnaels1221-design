@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 90" width="100%" role="img" aria-label="Natnael Andualem Neon Cyberpunk Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 90" width="100%" role="img" aria-label="Natnael Andualem Tactical Cyber Footer">
   <defs>
     <linearGradient id="footNeon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090b16" />
-      <stop offset="50%" stop-color="#171332" />
-      <stop offset="100%" stop-color="#090b16" />
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="50%" stop-color="#0b1528" />
+      <stop offset="100%" stop-color="#050811" />
     </linearGradient>
     <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" />
-      <stop offset="50%" stop-color="#bb9af7" />
-      <stop offset="100%" stop-color="#ff2a85" />
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#ff5500" />
     </linearGradient>
     <style>
       .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
@@ -19,19 +19,19 @@
 
   <rect x="1.5" y="1.5" width="857" height="87" rx="10" fill="url(#footNeon)" stroke="url(#rimGrad)" stroke-width="1.4" />
 
-  <!-- Dual Travelling Energy Pulses -->
-  <line x1="20" y1="22" x2="840" y2="22" stroke="#bb9af7" stroke-opacity="0.22" stroke-width="1.2" />
-  <rect x="20" y="20" width="85" height="4" rx="2" fill="#00f0ff">
+  <!-- Dual Travelling Cyan + Blaze Orange Pulses -->
+  <line x1="20" y1="22" x2="840" y2="22" stroke="#3b82f6" stroke-opacity="0.25" stroke-width="1.2" />
+  <rect x="20" y="20" width="85" height="4" rx="2" fill="#00e5ff">
     <animate attributeName="x" values="20;755;20" dur="4s" repeatCount="indefinite" />
   </rect>
-  <rect x="755" y="20" width="85" height="4" rx="2" fill="#ff2a85">
+  <rect x="755" y="20" width="85" height="4" rx="2" fill="#ff5500">
     <animate attributeName="x" values="755;20;755" dur="4s" repeatCount="indefinite" />
   </rect>
 
-  <text x="430" y="52" text-anchor="middle" class="mono" font-size="13" fill="#c0caf5">
-    <tspan fill="#00f0ff">[END_OF_TRANSMISSION]</tspan> // THANKS FOR VISITING THE GRID <tspan fill="#ff2a85" class="blink">&#9612;</tspan>
+  <text x="430" y="52" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1">
+    <tspan fill="#00e5ff">[END_OF_TRANSMISSION]</tspan> // SYSTEM SECURE — THANKS FOR VISITING <tspan fill="#ff5500" class="blink">&#9608;</tspan>
   </text>
-  <text x="430" y="72" text-anchor="middle" class="mono" font-size="11" fill="#7aa2f7">
+  <text x="430" y="72" text-anchor="middle" class="mono" font-size="11" fill="#60a5fa">
     github.com/natnaels1221-design • Wachamo University • Ethiopia
   </text>
 </svg>
