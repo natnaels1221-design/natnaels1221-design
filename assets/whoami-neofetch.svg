@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="100%" role="img" aria-label="Natnael Andualem Neofetch System Profile">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a0e" />
+      <stop offset="100%" stop-color="#09130d" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="318" rx="10" fill="url(#cardBg)" stroke="#00ff41" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- Top Command Header -->
+  <rect x="1" y="1" width="858" height="32" rx="10" fill="#0d1512" />
+  <rect x="1" y="20" width="858" height="14" fill="#0d1512" />
+  <line x1="1" y1="33" x2="859" y2="33" stroke="#00ff41" stroke-opacity="0.25" stroke-width="1" />
+  <text x="20" y="21" class="mono" font-size="12" fill="#00ff41">$ neofetch --config ~/.natnael/profile.conf</text>
+  <text x="840" y="21" text-anchor="end" class="mono" font-size="11" fill="#39d353">[UID: 1221]</text>
+
+  <!-- Left Panel: Matrix Terminal Emblem Box -->
+  <rect x="20" y="50" width="240" height="248" rx="6" fill="#040806" stroke="#00ff41" stroke-opacity="0.25" stroke-width="1" />
+  <g class="mono" font-size="11.5" fill="#00ff41" xml:space="preserve">
+    <text x="38" y="84" fill="#39d353">   ___________________   </text>
+    <text x="38" y="100" fill="#00ff41">  /  _______________  \  </text>
+    <text x="38" y="116" fill="#00ff41"> |  |  &gt;_ NATNAEL   |  | </text>
+    <text x="38" y="132" fill="#00ff41"> |  |  $ whoami     |  | </text>
+    <text x="38" y="148" fill="#7ee787"> |  |  [SWE_DEV]    |  | </text>
+    <text x="38" y="164" fill="#00ff41"> |  |_______________|  | </text>
+    <text x="38" y="180" fill="#39d353">  \___________________/  </text>
+    <text x="38" y="196" fill="#00c832">       _|_______|_       </text>
+    <text x="38" y="212" fill="#00c832">   ___/___________\___   </text>
+    <text x="38" y="228" fill="#008f11">  |  [#############]  |  </text>
+    <text x="38" y="244" fill="#008f11">  |___________________|  </text>
+  </g>
+  <circle cx="44" cy="276" r="4" fill="#00ff41" class="pulse" />
+  <text x="56" y="280" class="mono" font-size="11" fill="#7ee787">UPLINK: ETHIOPIA NODE</text>
+
+  <!-- Right Panel: Neofetch Output -->
+  <text x="285" y="70" class="mono" font-size="14" font-weight="bold">
+    <tspan fill="#00ff41">natnaels1221-design</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#58a6ff">github.com</tspan>
+  </text>
+  <text x="285" y="88" class="mono" font-size="12" fill="#00ff41" opacity="0.7">--------------------------------------------------</text>
+
+  <g class="mono" font-size="12.5">
+    <text x="285" y="112"><tspan fill="#00ff41" font-weight="bold">NAME      :</tspan> <tspan fill="#e6edf3">Natnael Andualem</tspan></text>
+    <text x="285" y="135"><tspan fill="#00ff41" font-weight="bold">ROLE      :</tspan> <tspan fill="#e6edf3">Software Engineering Student @ Wachamo Univ.</tspan></text>
+    <text x="285" y="158"><tspan fill="#00ff41" font-weight="bold">LOCATION  :</tspan> <tspan fill="#e6edf3">Ethiopia</tspan></text>
+    <text x="285" y="181"><tspan fill="#00ff41" font-weight="bold">LANGUAGES :</tspan> <tspan fill="#e6edf3">PHP • JavaScript • Python • Java • SQL</tspan></text>
+    <text x="285" y="204"><tspan fill="#00ff41" font-weight="bold">WEB/STACK :</tspan> <tspan fill="#e6edf3">HTML5 • CSS3 • React • Node.js • MySQL</tspan></text>
+    <text x="285" y="227"><tspan fill="#00ff41" font-weight="bold">CURRENT   :</tspan> <tspan fill="#7ee787">Hidase Car Rental (Agent &amp; Admin Portals)</tspan></text>
+    <text x="285" y="250"><tspan fill="#00ff41" font-weight="bold">MINDSET   :</tspan> <tspan fill="#e6edf3">Obsessed with logic &amp; meaningful systems</tspan></text>
+    <text x="285" y="273"><tspan fill="#00ff41" font-weight="bold">CONTACT   :</tspan> <tspan fill="#58a6ff">natnaels1221@gmail.com</tspan></text>
+  </g>
+
+  <!-- Terminal Color Palette Blocks -->
+  <g transform="translate(285, 286)">
+    <rect x="0" y="0" width="26" height="14" rx="2" fill="#0d1117" stroke="#30363d" />
+    <rect x="30" y="0" width="26" height="14" rx="2" fill="#003b00" />
+    <rect x="60" y="0" width="26" height="14" rx="2" fill="#008f11" />
+    <rect x="90" y="0" width="26" height="14" rx="2" fill="#00c832" />
+    <rect x="120" y="0" width="26" height="14" rx="2" fill="#00ff41" />
+    <rect x="150" y="0" width="26" height="14" rx="2" fill="#7ee787" />
+    <rect x="180" y="0" width="26" height="14" rx="2" fill="#58a6ff" />
+    <rect x="210" y="0" width="26" height="14" rx="2" fill="#e6edf3" />
+  </g>
+</svg>

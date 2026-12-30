@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 90" width="100%" role="img" aria-label="Natnael Andualem Matrix Footer">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05080b" />
+      <stop offset="50%" stop-color="#0a160e" />
+      <stop offset="100%" stop-color="#05080b" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      .blink { animation: blinkCur 1s steps(2, start) infinite; }
+      @keyframes blinkCur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="88" rx="10" fill="url(#footGrad)" stroke="#00ff41" stroke-opacity="0.35" stroke-width="1.2" />
+
+  <!-- Animated Signal Line -->
+  <line x1="20" y1="22" x2="840" y2="22" stroke="#00ff41" stroke-opacity="0.2" stroke-width="1" />
+  <rect x="20" y="20.5" width="90" height="3" rx="1.5" fill="#00ff41" opacity="0.85">
+    <animate attributeName="x" values="20;750;20" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+
+  <text x="430" y="52" text-anchor="middle" class="mono" font-size="13" fill="#7ee787">
+    <tspan fill="#00ff41">[EOF]</tspan> // TRANSMISSION COMPLETE — THANKS FOR STOPPING BY <tspan fill="#00ff41" class="blink">&#9608;</tspan>
+  </text>
+  <text x="430" y="72" text-anchor="middle" class="mono" font-size="11" fill="#8b949e">
+    git clone https://github.com/natnaels1221-design • Wachamo University • Ethiopia
+  </text>
+</svg>

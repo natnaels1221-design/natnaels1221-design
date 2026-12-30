@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" width="100%" role="img" aria-label="Natnael Andualem Hacker Terminal Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080b" />
+      <stop offset="50%" stop-color="#08120c" />
+      <stop offset="100%" stop-color="#05080b" />
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#00ff41" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0.35" />
+    </linearGradient>
+    <filter id="neon" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#00ff41" fill-opacity="0.025" />
+    </pattern>
+    <clipPath id="screenClip">
+      <rect x="2" y="34" width="856" height="244" rx="0" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      .rain { font-family: 'Cascadia Code', Consolas, monospace; font-size: 12px; fill: #00ff41; }
+      .blink { animation: blinkAnim 1s steps(2, start) infinite; }
+      .pulse { animation: pulseAnim 2s ease-in-out infinite; }
+      .glitch { animation: glitchAnim 5s infinite; }
+      @keyframes blinkAnim { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulseAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @keyframes glitchAnim {
+        0%, 92%, 100% { transform: translate(0, 0); }
+        93% { transform: translate(-2px, 1px); }
+        95% { transform: translate(2px, -1px); }
+        97% { transform: translate(-1px, 0); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Terminal Frame -->
+  <rect x="1" y="1" width="858" height="278" rx="10" fill="url(#bgGrad)" stroke="url(#borderGlow)" stroke-width="1.5" />
+
+  <!-- Title Bar -->
+  <path d="M 1 11 Q 1 1 11 1 L 849 1 Q 859 1 859 11 L 859 34 L 1 34 Z" fill="#0d1512" />
+  <line x1="1" y1="34" x2="859" y2="34" stroke="#00ff41" stroke-opacity="0.28" stroke-width="1" />
+  <circle cx="22" cy="18" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="18" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="18" r="5.5" fill="#27c93f" />
+  <text x="430" y="22" text-anchor="middle" class="mono" font-size="12" fill="#7ee787" opacity="0.9">root@natnaels1221-design:~/matrix — bash — 120x36</text>
+
+  <!-- Status Badge in Titlebar -->
+  <circle cx="775" cy="18" r="4" fill="#00ff41" class="pulse" />
+  <text x="786" y="22" class="mono" font-size="11" fill="#00ff41" font-weight="bold">ONLINE</text>
+
+  <!-- Matrix Rain Background Layer -->
+  <g clip-path="url(#screenClip)" opacity="0.26">
+    <g class="rain">
+      <text x="24" y="0">0<tspan x="24" dy="16">1</tspan><tspan x="24" dy="16">F</tspan><tspan x="24" dy="16">0</tspan><tspan x="24" dy="16">7</tspan><tspan x="24" dy="16">A</tspan><tspan x="24" dy="16">1</tspan><tspan x="24" dy="16">E</tspan><tspan x="24" dy="16">0</tspan><animateTransform attributeName="transform" type="translate" from="0 -140" to="0 300" dur="6.5s" repeatCount="indefinite" /></text>
+      <text x="74" y="0" opacity="0.7">1<tspan x="74" dy="16">0</tspan><tspan x="74" dy="16">1</tspan><tspan x="74" dy="16">1</tspan><tspan x="74" dy="16">0</tspan><tspan x="74" dy="16">D</tspan><tspan x="74" dy="16">4</tspan><tspan x="74" dy="16">F</tspan><animateTransform attributeName="transform" type="translate" from="0 -180" to="0 300" dur="8.2s" repeatCount="indefinite" /></text>
+      <text x="132" y="0" opacity="0.55">C<tspan x="132" dy="16">0</tspan><tspan x="132" dy="16">D</tspan><tspan x="132" dy="16">E</tspan><tspan x="132" dy="16">1</tspan><tspan x="132" dy="16">0</tspan><tspan x="132" dy="16">1</tspan><animateTransform attributeName="transform" type="translate" from="0 -110" to="0 300" dur="5.8s" repeatCount="indefinite" /></text>
+      <text x="195" y="0" opacity="0.45">P<tspan x="195" dy="16">H</tspan><tspan x="195" dy="16">P</tspan><tspan x="195" dy="16">0</tspan><tspan x="195" dy="16">1</tspan><tspan x="195" dy="16">9</tspan><tspan x="195" dy="16">A</tspan><animateTransform attributeName="transform" type="translate" from="0 -160" to="0 300" dur="9.1s" repeatCount="indefinite" /></text>
+      <text x="275" y="0" opacity="0.4">1<tspan x="275" dy="16">0</tspan><tspan x="275" dy="16">1</tspan><tspan x="275" dy="16">0</tspan><tspan x="275" dy="16">B</tspan><tspan x="275" dy="16">2</tspan><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 300" dur="7.4s" repeatCount="indefinite" /></text>
+      <text x="580" y="0" opacity="0.45">S<tspan x="580" dy="16">Q</tspan><tspan x="580" dy="16">L</tspan><tspan x="580" dy="16">1</tspan><tspan x="580" dy="16">0</tspan><tspan x="580" dy="16">F</tspan><tspan x="580" dy="16">8</tspan><animateTransform attributeName="transform" type="translate" from="0 -150" to="0 300" dur="7.9s" repeatCount="indefinite" /></text>
+      <text x="655" y="0" opacity="0.6">0<tspan x="655" dy="16">x</tspan><tspan x="655" dy="16">F</tspan><tspan x="655" dy="16">F</tspan><tspan x="655" dy="16">4</tspan><tspan x="655" dy="16">1</tspan><tspan x="655" dy="16">0</tspan><animateTransform attributeName="transform" type="translate" from="0 -130" to="0 300" dur="5.4s" repeatCount="indefinite" /></text>
+      <text x="725" y="0" opacity="0.75">J<tspan x="725" dy="16">S</tspan><tspan x="725" dy="16">1</tspan><tspan x="725" dy="16">0</tspan><tspan x="725" dy="16">E</tspan><tspan x="725" dy="16">3</tspan><tspan x="725" dy="16">A</tspan><animateTransform attributeName="transform" type="translate" from="0 -190" to="0 300" dur="6.9s" repeatCount="indefinite" /></text>
+      <text x="785" y="0" opacity="0.65">1<tspan x="785" dy="16">0</tspan><tspan x="785" dy="16">1</tspan><tspan x="785" dy="16">1</tspan><tspan x="785" dy="16">0</tspan><tspan x="785" dy="16">0</tspan><tspan x="785" dy="16">1</tspan><animateTransform attributeName="transform" type="translate" from="0 -140" to="0 300" dur="4.9s" repeatCount="indefinite" /></text>
+      <text x="832" y="0" opacity="0.85">A<tspan x="832" dy="16">7</tspan><tspan x="832" dy="16">C</tspan><tspan x="832" dy="16">1</tspan><tspan x="832" dy="16">0</tspan><tspan x="832" dy="16">E</tspan><tspan x="832" dy="16">9</tspan><animateTransform attributeName="transform" type="translate" from="0 -100" to="0 300" dur="6.1s" repeatCount="indefinite" /></text>
+    </g>
+
+    <!-- CRT Scanline Sweep -->
+    <rect x="0" y="34" width="860" height="3" fill="#00ff41" fill-opacity="0.14">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="0 245" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Scanlines Texture -->
+  <rect x="2" y="34" width="856" height="244" fill="url(#scanlines)" />
+
+  <!-- Terminal Prompt Line 1 -->
+  <text x="28" y="68" class="mono" font-size="13" fill="#39d353">
+    <tspan fill="#00ff41" font-weight="bold">natnael@matrix</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">./boot_identity.sh --user=natnaels1221-design --mode=cyber</tspan>
+  </text>
+
+  <!-- Main Glitch / Neon Title -->
+  <g class="glitch" filter="url(#neon)">
+    <text x="430" y="134" text-anchor="middle" class="mono" font-size="46" font-weight="bold" letter-spacing="6" fill="#00ff41">NATNAEL ANDUALEM</text>
+  </g>
+
+  <!-- Subtitle Tagline -->
+  <rect x="105" y="154" width="650" height="28" rx="4" fill="#00ff41" fill-opacity="0.08" stroke="#00ff41" stroke-opacity="0.35" stroke-width="1" />
+  <text x="430" y="173" text-anchor="middle" class="mono" font-size="13" fill="#7ee787" letter-spacing="1.2">
+    &gt; SOFTWARE ENGINEERING STUDENT  //  LOGIC OBSESSED  //  SYSTEM BUILDER
+  </text>
+
+  <!-- System Telemetry Row -->
+  <text x="28" y="216" class="mono" font-size="12.5" fill="#7ee787">
+    <tspan fill="#00ff41">[OK]</tspan> Stack loaded: <tspan fill="#e6edf3">PHP • MySQL • JavaScript • React • Node.js • Python • Java</tspan>
+  </text>
+  <text x="28" y="238" class="mono" font-size="12.5" fill="#7ee787">
+    <tspan fill="#00ff41">[OK]</tspan> Node: <tspan fill="#e6edf3">Wachamo University, Ethiopia</tspan>   |   <tspan fill="#00ff41">HANDLE:</tspan> <tspan fill="#e6edf3">@natnaels1221-design</tspan>
+  </text>
+
+  <!-- Active Prompt + Blinking Block Cursor -->
+  <text x="28" y="262" class="mono" font-size="13">
+    <tspan fill="#00ff41" font-weight="bold">natnael@matrix</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#00ff41" class="blink">&#9608;</tspan>
+  </text>
+</svg>
