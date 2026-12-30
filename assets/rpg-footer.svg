@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 86" width="100%" role="img" aria-label="Natnael Andualem Gamer RPG Footer">
+  <defs>
+    <style>
+      .mono { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="856" height="82" rx="8" fill="#0f0b1e" stroke="#fde047" stroke-opacity="0.5" stroke-width="1.5" />
+  <!-- Bouncing Gold Pixel Coin -->
+  <g shape-rendering="crispEdges">
+    <rect x="34" y="30" width="18" height="22" rx="3" fill="#fde047" stroke="#f59e0b" stroke-width="2">
+      <animate attributeName="y" values="30;22;30" dur="1.4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="808" y="30" width="18" height="22" rx="3" fill="#fde047" stroke="#f59e0b" stroke-width="2">
+      <animate attributeName="y" values="30;22;30" dur="1.4s" begin="0.7s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <text x="430" y="38" text-anchor="middle" class="mono" font-size="13" font-weight="bold" fill="#fde047">
+    ★ ACHIEVEMENT UNLOCKED: VISITED NATNAEL'S ARENA ★
+  </text>
+  <text x="430" y="60" text-anchor="middle" class="mono" font-size="11.5" fill="#c084fc">
+    GAME SAVED  •  github.com/natnaels1221-design  •  Wachamo University
+  </text>
+</svg>

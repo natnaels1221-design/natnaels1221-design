@@ -1,90 +1,84 @@
 <div align="center">
-  <img src="./assets/cyber-hero.svg" alt="Natnael Andualem Neon Cyberpunk Banner" width="100%" />
+  <img src="./assets/rpg-hero.svg" alt="Natnael Andualem Gamer RPG Banner" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
   <a href="mailto:natnaels1221@gmail.com">
-    <img src="https://img.shields.io/badge/MAIL-natnaels1221%40gmail.com-1A1B26?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=FF2A85" alt="Email" />
+    <img src="https://img.shields.io/badge/SEND_CO--OP_INVITE-natnaels1221%40gmail.com-171130?style=for-the-badge&logo=gmail&logoColor=FDE047&labelColor=6B21A8" alt="Email" />
   </a>
   <a href="https://github.com/natnaels1221-design?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOS-EXPLORE_GRID-1A1B26?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=56268C" alt="Repositories" />
+    <img src="https://img.shields.io/badge/QUEST_ARCHIVE-REPOSITORIES-171130?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=1E3A8A" alt="Repositories" />
   </a>
-  <img src="https://img.shields.io/badge/WACHAMO_UNIV-SOFTWARE_ENG-1A1B26?style=for-the-badge&logo=codeforces&logoColor=FF2A85&labelColor=241744" alt="Wachamo University" />
+  <img src="https://img.shields.io/badge/CLASS-FULL--STACK_KNIGHT-171130?style=for-the-badge&logo=gamepad&logoColor=22C55E&labelColor=14532D" alt="Class" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/cyber-hud-stats.svg" alt="Natnael Andualem Tokyo Night Cyber HUD" width="100%" />
+  <img src="./assets/rpg-character-sheet.svg" alt="Natnael Andualem RPG Character Sheet" width="100%" />
 </div>
 
 ---
 
-### `// CYBER_ARSENAL`
+### `⚔️ EQUIPPED TECH GEAR`
 
 <div align="center">
 
-**`◈ CORE LANGUAGES & DATA ◈`**
-
-![PHP](https://img.shields.io/badge/PHP-1A1B26?style=for-the-badge&logo=php&logoColor=00F0FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-1A1B26?style=for-the-badge&logo=javascript&logoColor=FF2A85)
-![Python](https://img.shields.io/badge/Python-1A1B26?style=for-the-badge&logo=python&logoColor=00F0FF)
-![Java](https://img.shields.io/badge/Java-1A1B26?style=for-the-badge&logo=openjdk&logoColor=FF9E64)
-![HTML5](https://img.shields.io/badge/HTML5-1A1B26?style=for-the-badge&logo=html5&logoColor=FF2A85)
-![CSS3](https://img.shields.io/badge/CSS3-1A1B26?style=for-the-badge&logo=css3&logoColor=00F0FF)
-![MySQL](https://img.shields.io/badge/MySQL-1A1B26?style=for-the-badge&logo=mysql&logoColor=BB9AF7)
-
-**`◈ FRAMEWORKS & TOOLS ◈`**
-
-![React](https://img.shields.io/badge/React-1A1B26?style=for-the-badge&logo=react&logoColor=00F0FF)
-![Node.js](https://img.shields.io/badge/Node.js-1A1B26?style=for-the-badge&logo=nodedotjs&logoColor=BB9AF7)
-![Git](https://img.shields.io/badge/Git-1A1B26?style=for-the-badge&logo=git&logoColor=FF2A85)
-![GitHub](https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=00F0FF)
+![PHP](https://img.shields.io/badge/PHP-171130?style=for-the-badge&logo=php&logoColor=FDE047)
+![MySQL](https://img.shields.io/badge/MySQL-171130?style=for-the-badge&logo=mysql&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-171130?style=for-the-badge&logo=javascript&logoColor=FDE047)
+![React](https://img.shields.io/badge/React-171130?style=for-the-badge&logo=react&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-171130?style=for-the-badge&logo=nodedotjs&logoColor=22C55E)
+![Python](https://img.shields.io/badge/Python-171130?style=for-the-badge&logo=python&logoColor=FDE047)
+![Java](https://img.shields.io/badge/Java-171130?style=for-the-badge&logo=openjdk&logoColor=F59E0B)
+![HTML5](https://img.shields.io/badge/HTML5-171130?style=for-the-badge&logo=html5&logoColor=EF4444)
+![CSS3](https://img.shields.io/badge/CSS3-171130?style=for-the-badge&logo=css3&logoColor=38BDF8)
+![Git](https://img.shields.io/badge/Git-171130?style=for-the-badge&logo=git&logoColor=F59E0B)
+![GitHub](https://img.shields.io/badge/GitHub-171130?style=for-the-badge&logo=github&logoColor=C084FC)
 
 </div>
 
 ---
 
-### `// DEPLOYED_MODULES`
+### `📜 QUEST LOG`
 
-| Module | Tech Stack | Objective | State |
-| :--- | :--- | :--- | :--- |
-| **[Hidase-Car-Rental-Sytem](https://github.com/abenimerkine-ruchu/Hidase-Car-Rental-Sytem)** | `PHP` `MySQL` `JS` `CSS` | Agent Inspection Portal, Admin Dashboard, Fleet/Photo Editing & Maintenance Ops | `ONLINE` |
-| **[Calculator-project](https://github.com/natnaels1221-design/Calculator-project)** | `HTML` `CSS` `JavaScript` | Sleek dark-themed interactive calculator | `LIVE` |
-| **[Rock-Paper-Scissor-Game](https://github.com/natnaels1221-design/Rock-Paper-Scissor-Game)** | `JavaScript` `HTML` `CSS` | Interactive browser game powered by core JS logic | `LIVE` |
-| **[solar-system-animation](https://github.com/natnaels1221-design/solar-system-animation)** | `HTML` `CSS` | Pure CSS orbital solar system simulation | `LIVE` |
-| **[sweet-login-page](https://github.com/natnaels1221-design/sweet-login-page)** | `CSS` `HTML` | First custom styled authentication UI | `LEGACY` |
+| Quest | Mode | Loadout | Objective & Loot | Rank |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Hidase-Car-Rental-Sytem](https://github.com/abenimerkine-ruchu/Hidase-Car-Rental-Sytem)** | `CO-OP RAID` | `PHP` `MySQL` `JS` `CSS` | Built Agent Inspection Portal, Admin Dashboard, Fleet/Photo Editor & Maintenance Ops | `ACTIVE` |
+| **[Calculator-project](https://github.com/natnaels1221-design/Calculator-project)** | `SOLO` | `HTML` `CSS` `JavaScript` | Sleek dark-themed interactive calculator | `CLEARED` |
+| **[Rock-Paper-Scissor-Game](https://github.com/natnaels1221-design/Rock-Paper-Scissor-Game)** | `ARCADE` | `JavaScript` `HTML` `CSS` | Classic hand-battle mini-game with JS logic | `CLEARED` |
+| **[solar-system-animation](https://github.com/natnaels1221-design/solar-system-animation)** | `VISUAL` | `HTML` `CSS` | Animated orbital solar system simulation | `CLEARED` |
+| **[sweet-login-page](https://github.com/natnaels1221-design/sweet-login-page)** | `ORIGIN` | `CSS` `HTML` | First custom styled login UI quest | `CLEARED` |
 
 ---
 
-### `// CONTRIBUTION_SYNTHWAVE`
+### `🐍 ARCADE SNAKE DUNGEON`
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/natnaels1221-design/natnaels1221-design/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/natnaels1221-design/natnaels1221-design/output/github-snake.svg" />
-    <img alt="natnaels1221-design cyberpunk contribution snake" src="https://raw.githubusercontent.com/natnaels1221-design/natnaels1221-design/output/github-snake-dark.svg" />
+    <img alt="natnaels1221-design RPG contribution snake" src="https://raw.githubusercontent.com/natnaels1221-design/natnaels1221-design/output/github-snake-dark.svg" />
   </picture>
 </div>
 
 ---
 
 <details>
-  <summary><code>◈ DECRYPT_CYBER_DECK.json — expand runtime specs</code></summary>
+  <summary><code>🗝️ OPEN INVENTORY.cfg — view player loadout</code></summary>
 
-```json
-{
-  "developer": "Natnael Andualem",
-  "handle": "natnaels1221-design",
-  "theme": "Neon Cyberpunk // Tokyo Night",
-  "university": "Wachamo University (Software Engineering)",
-  "location": "Ethiopia",
-  "stack": ["PHP", "MySQL", "JavaScript", "React", "Node.js", "Python", "Java"],
-  "philosophy": "Obsessed with logic & building meaningful systems.",
-  "contact": "natnaels1221@gmail.com"
-}
+```ini
+[PLAYER]
+Name = Natnael Andualem
+Handle = natnaels1221-design
+Class = Software Engineering Student & Full-Stack Builder
+Guild = Wachamo University (Ethiopia)
+Perk = Obsessed with logic & building meaningful things
+
+[CONTACT]
+Email = natnaels1221@gmail.com
 ```
 
 </details>
@@ -92,5 +86,5 @@
 <br />
 
 <div align="center">
-  <img src="./assets/cyber-footer.svg" alt="Natnael Andualem Neon Cyberpunk Footer" width="100%" />
+  <img src="./assets/rpg-footer.svg" alt="Natnael Andualem Gamer RPG Footer" width="100%" />
 </div>
